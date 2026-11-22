@@ -1,0 +1,46 @@
+name: Missing Patch
+description: Report a patch in the Paper stream missing from Whiteout.
+labels: ["missing patch"]
+projects: ["Rektroth/Whiteout"]
+type: bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is for reporting bug patches present within the Paper project stream that are not featured in Whiteout. **It is not for requesting new patches not present in Paper.** It must be completed with as much detail as is reasonable and necessary. Reports lacking necessary details are subject to be closed without further investigation.
+  - type: input
+    id: the-bug
+    attributes:
+      label: What bug?
+      description: Provide a link to the bug from the Mojira bug tracker.
+      placeholder: "https://bugs.mojang.com/browse/MC/issues/MC-108513"
+    validations:
+      required: true
+  - type: input
+    id: the-patch
+    attributes:
+      label: How is it patched?
+      description: If possible, provide a link to at least part of the code that is responsible for patching the above bug. This can be a pull request, commit, repo file, etc.
+      placeholder: "https://github.com/PaperMC/Paper/pull/5734"
+    validations:
+      required: false
+  - type: dropdown
+    id: upstream-source
+    attributes:
+      label: Where is it originally patched?
+      description: If you know which project the patch originates from, select it here; otherwise simply select which project you know it is featured in.
+      options:
+        - Spigot
+        - Paper
+        - Purpur
+      default: 1
+    validations:
+      required: true
+  - type: checkboxes
+    id: crucial-checks
+    attributes:
+      label: Some things to check...
+      description: Before submitting this report, you must confirm that all of the below are true. **Intentionally circumventing this step will result in your account being blocked from submitting future issues.**
+      options:
+        - label: This patch is not already featured in the latest version of Whiteout
+          required: true
