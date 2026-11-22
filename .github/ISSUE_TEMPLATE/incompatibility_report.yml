@@ -2,7 +2,7 @@ name: Mod Compatibility Issue
 description: Report an issue that occurs when Whiteout is installed with another mod.
 labels: ["incompatibility"]
 projects: ["Rektroth/Whiteout"]
-type: bug
+type: incompatibility
 body:
   - type: markdown
     attributes:

@@ -2,7 +2,7 @@ name: Missing Patch
 description: Report a patch in the Paper stream missing from Whiteout.
 labels: ["missing patch"]
 projects: ["Rektroth/Whiteout"]
-type: bug
+type: feature
 body:
   - type: markdown
     attributes:
