@@ -28,8 +28,6 @@ public abstract class ServerLevelMixin extends Level {
      * @param registryAccess            boilerplate
      * @param dimensionTypeRegistration boilerplate
      * @param isClientSide              boilerplate
-     * @param isDebug                   boilerplate
-     * @param biomeZoomSeed             boilerplate
      * @param maxChainedNeighborUpdates boilerplate
      */
     protected ServerLevelMixin(
@@ -38,8 +36,6 @@ public abstract class ServerLevelMixin extends Level {
         final RegistryAccess registryAccess,
         final Holder<DimensionType> dimensionTypeRegistration,
         final boolean isClientSide,
-        final boolean isDebug,
-        final long biomeZoomSeed,
         final int maxChainedNeighborUpdates
     ) {
         super(
@@ -48,8 +44,6 @@ public abstract class ServerLevelMixin extends Level {
             registryAccess,
             dimensionTypeRegistration,
             isClientSide,
-            isDebug,
-            biomeZoomSeed,
             maxChainedNeighborUpdates
         );
     }

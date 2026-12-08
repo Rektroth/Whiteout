@@ -6,7 +6,7 @@
   "mixins": [
     "breakingpermablocks.BlockBehaviourMixin",
     "breakingpermablocks.BlockStateBaseMixin",
-    "breakingpermablocks.DispenseItemBehaviorMixin",
+    "breakingpermablocks.GrowPlantDispenseBehaviorMixin",
     "breakingpermablocks.ItemStackMixin",
     "breakingpermablocks.LevelMixin",
     "breakingpermablocks.PistonBaseBlockMixin",
@@ -19,7 +19,6 @@
     "mc117075.LevelMixin",
     "mc121706.RangedBowAttackGoalMixin",
     "mc123450.ItemFrameMixin",
-    "mc123848.ItemFrameMixin",
     "mc145260.MinecraftServerMixin",
     "mc147659.CatSpawnMixin",
     "mc153010.FoxMixin",

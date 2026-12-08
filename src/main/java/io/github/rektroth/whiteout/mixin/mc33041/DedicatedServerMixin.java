@@ -56,6 +56,7 @@ public abstract class DedicatedServerMixin extends MinecraftServer {
 	 * @param levelLoadListener   boilerplate
 	 * @param propagatesCrashes   boilerplate
 	 * @param notificationManager boilerplate
+	 * @param minRekeyTimeMs      boilerplate
 	 */
 	public DedicatedServerMixin(
 		Thread serverThread,
@@ -68,7 +69,8 @@ public abstract class DedicatedServerMixin extends MinecraftServer {
 		Services services,
 		LevelLoadListener levelLoadListener,
 		boolean propagatesCrashes,
-		NotificationManager notificationManager
+		NotificationManager notificationManager,
+		final long minRekeyTimeMs
 	) {
 		super(
 			serverThread,
@@ -81,7 +83,8 @@ public abstract class DedicatedServerMixin extends MinecraftServer {
 			services,
 			levelLoadListener,
 			propagatesCrashes,
-			notificationManager);
+			notificationManager,
+			minRekeyTimeMs);
 	}
 
 	/**

@@ -54,13 +54,17 @@ public class BreakDoorGoalMixin extends DoorInteractGoal {
 	 */
 	@Redirect(
 		at = @At(
-			ordinal = 2,
 			target = "Lnet/minecraft/world/level/Level;levelEvent(ILnet/minecraft/core/BlockPos;I)V",
-			value = "INVOKE"
+			value = "INVOKE:LAST"
 		),
 		method = "tick"
 	)
-	private void syncWorldEventWithOldDoorState(Level instance, int type, BlockPos pos, int data) {
+	private void syncWorldEventWithOldDoorState(
+		Level instance,
+		int type,
+		BlockPos pos,
+		int data
+	) {
 		instance.levelEvent(type, pos, Block.getId(oldDoorState));
 	}
 }
