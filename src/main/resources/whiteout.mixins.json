@@ -48,6 +48,7 @@
     "mc300685.WaypointCommandMixin",
     "mc301114.CombatTrackerMixin",
     "mc302446.PlayerSpawnFinderMixin",
+    "mc306582.ServerGamePacketListenerImplMixin",
     "mc33041.DedicatedServerMixin",
     "mc84789.WolfBegGoalMixin",
     "mc98153.PlayerListMixin",

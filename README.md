@@ -43,6 +43,7 @@ Whiteout is an attempt to implement the gameplay and mechanic consistency patche
 | [MC-300685](https://bugs.mojang.com/browse/MC-300685) | Paper           | ✔️                 | Running '/waypoint modify' on an entity in another dimension causes the waypoint to appear in the executor's dimension               |
 | [MC-301114](https://bugs.mojang.com/browse/MC-301114) | Paper           | ❌                  | Memory leak when an entity is frequently damaged                                                                                     |
 | [MC-302446](https://bugs.mojang.com/browse/MC-302446) | Paper           | ✔️                  | High values of the respawn_radius game rule cause the player to respawn very close to the northern part of the radius                                                                                     |
+| [MC-306582](https://bugs.mojang.com/browse/MC-306582) | Paper           | ✔️                  | Interacting with blocks sometimes causes the height limit warning to appear                                                                                     |
 | *N/A*                                                 | Paper           | ❌                  | Accessing the nether roof                                                                                                            |
 | *N/A*                                                 | Paper           | ❌                  | Breaking permanent blocks                                                                                                            |
 
