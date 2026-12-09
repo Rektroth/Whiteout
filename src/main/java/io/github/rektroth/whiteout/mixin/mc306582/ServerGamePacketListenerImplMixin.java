@@ -18,10 +18,7 @@ public abstract class ServerGamePacketListenerImplMixin {
      * @param limit     boilerplate
      */
     @Redirect(
-        at = @At(
-            ordinal = 5,
-            target = "Lnet/minecraft/server/level/ServerPlayer;sendBuildLimitMessage(ZI)V",
-            value = "INVOKE"),
+        at = @At(target = "Lnet/minecraft/server/level/ServerPlayer;sendBuildLimitMessage(ZI)V", value = "INVOKE:LAST"),
         method = "handleUseItemOn")
     private void dontSendBuildLimitMessage(ServerPlayer instance, boolean isTooHigh, int limit) {
         // do nothing
