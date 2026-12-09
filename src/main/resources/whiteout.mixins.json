@@ -30,6 +30,7 @@
     "mc167279.BeeMixin",
     "mc171420.MinecraftServerMixin",
     "mc177381.LocateCommandMixin",
+    "mc17876.LivingEntityMixin",
     "mc179072.SwellGoalMixin",
     "mc188840.PistonBaseBlockMixin",
     "mc243057.AbstractFurnaceBlockEntityMixin",

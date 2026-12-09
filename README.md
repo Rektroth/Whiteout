@@ -8,6 +8,7 @@ Whiteout is an attempt to implement the gameplay and mechanic consistency patche
 
 | Bug                                                   | Upstream Source | Enabled by Default | Name                                                                                                                                 |
 |-------------------------------------------------------|-----------------|--------------------|--------------------------------------------------------------------------------------------------------------------------------------|
+| [MC-17876](https://bugs.mojang.com/browse/MC-17876)   | Paper           | ✔️                 | Entities' health is capped at their base max health upon reload                                                                                              |
 | [MC-27056](https://bugs.mojang.com/browse/MC-27056)   | Paper           | ❌                  | You can blow the extension off a piston                                                                                              |
 | [MC-33041](https://bugs.mojang.com/browse/MC-33041)   | CraftBukkit     | ✔️                 | Dedicated server logs "java.io.IOException: The handle is invalid" on startup                                                        |
 | [MC-84789](https://bugs.mojang.com/browse/MC-84789)   | Paper           | ✔️                 | Wolves still beg for bones after being tamed                                                                                         |
