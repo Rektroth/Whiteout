@@ -37,11 +37,10 @@ public abstract class DedicatedServerMixin extends MinecraftServer {
 
 	/**
 	 * Handles console input.
-	 * @param msg    The message.
-	 * @param source The command source.
+	 * @param msg The message.
 	 */
 	@Shadow
-	public void handleConsoleInput(final String msg, final CommandSourceStack source) { }
+	public void handleConsoleInput(final String msg) { }
 
 	/**
 	 * boilerplate
@@ -114,7 +113,7 @@ public abstract class DedicatedServerMixin extends MinecraftServer {
 
 				try {
 					while (!DedicatedServerMixin.this.isStopped() && DedicatedServerMixin.this.isRunning() && (line = reader.readLine()) != null) {
-						DedicatedServerMixin.this.handleConsoleInput(line, DedicatedServerMixin.this.createCommandSourceStack());
+						DedicatedServerMixin.this.handleConsoleInput(line);
 					}
 				} catch (IOException var4) {
 					DedicatedServerMixin.LOGGER.error("Exception handling console input", (Throwable)var4);
